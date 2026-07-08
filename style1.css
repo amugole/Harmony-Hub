@@ -1,0 +1,134 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Body Styling */
+body {
+    background-color: #f3e9db;
+}
+
+/* Header Section */
+header {
+    /* background-color: #fff; */
+    padding: 40px;
+    height: 200px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    
+}
+
+/* Brand logo styling */
+.Brandlogo img {
+    width: 200px; /* Adjust as necessary */
+    height: auto;
+}
+
+/* Navigation Styling */
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end; /* Aligns to the right */
+    font-size: large;
+}
+
+.nav-links li {
+    margin-left: 70px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    padding: 10px;
+}
+
+.nav-links li a:hover {
+    text-decoration: none;
+    color: #f57c00;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    /* background-color: #fff; */
+    height: 400px;
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 3.5em;
+    font-weight: bold;
+    color: #000;
+}
+
+.hero-content .highlight {
+    color: #6b2fb9; /* Purple highlight */
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin: 20px 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+.read-more {
+    padding: 10px 20px;
+    background-color: #f57c00;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+.read-more:hover {
+    background-color: #f57c00;
+    opacity: 0.8;
+}
+
+/* Hero Image Styling */
+.hero-image img {
+    width: 500px;
+    height: auto;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-image img {
+        width: 300px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links li {
+        margin: 10px 0;
+    }
+}
