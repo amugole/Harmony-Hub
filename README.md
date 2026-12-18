@@ -1,43 +1,41 @@
-# Harmony Hub 🌿
-### AI-Powered Mental Wellness Support Platform
+# Harmony Hub
 
-## 📌 Overview
-Harmony Hub is a web-based mental wellness platform designed to provide accessible emotional support through an interactive chatbot and curated self-care resources. The platform aims to create a safe digital space where users can seek guidance, explore wellness content, and improve their mental well-being.
+Harmony Hub is a web-based wellness resource project with a browser-based chatbot interface. The chatbot currently uses predefined JavaScript responses matched to user-entered phrases.
 
-## ✨ Features
+## Current functionality visible in the repository
 
-- 🤖 AI-based chatbot for emotional assistance
-- 💬 Interactive conversations for user support
-- 🧘 Mental health and self-care resources
-- 📺 Curated wellness videos and helpful content
-- 🌐 Simple and user-friendly interface
+- A web interface for interacting with the chatbot.
+- Scripted responses for a set of wellness-related prompts.
+- Separate HTML, CSS, and JavaScript assets.
+- Wellness and mindfulness resource content.
 
-## 🛠️ Tech Stack
+## Technology currently evidenced
 
-**Frontend**
 - HTML
 - CSS
 - JavaScript
 
-**Backend**
-- Python
-- Flask
+The checked-in chatbot implementation uses a JavaScript response dictionary. This README therefore describes it as a **rule-based / scripted chatbot**, not as a trained NLP model or generative AI system. A Python/Flask backend, trained sentiment model, and YouTube API integration are not documented as implemented features here because they are not established by the visible repository files reviewed.
 
-**AI & NLP**
-- Natural Language Processing
-- Chatbot-based conversational system
+## Repository structure
 
-## ⚙️ Project Workflow
+The repository contains the main page assets, a `chatbot/` directory, and a `Mindfulness tips/` resource directory. Some filenames are still being cleaned up; for example, `index1.html` and `new_new_script.js` should be renamed once their exact roles and references are confirmed.
 
-1. User interacts with the Harmony Hub platform
-2. Chatbot analyzes user input
-3. Appropriate responses and wellness resources are provided
-4. Users receive guidance and emotional support
+## Run locally
 
-## 🚀 Future Enhancements
+1. Clone the repository:
 
-- Sentiment analysis for emotion detection
-- Personalized mental wellness recommendations
-- User authentication and profiles
-- Mood tracking dashboard
-- Advanced AI conversational capabilities
+   ```bash
+   git clone https://github.com/amugole/Harmony-Hub.git
+   cd Harmony-Hub
+   ```
+
+2. Open the main HTML page in a browser. If the project uses browser restrictions for local assets, serve the folder with a simple local development server.
+
+## Scope and safety
+
+This is an educational wellness-support interface. It is not a medical service, does not diagnose conditions, and should not replace professional mental-health care or emergency support.
+
+## Author
+
+**Amruta Gole** · [GitHub](https://github.com/amugole)
